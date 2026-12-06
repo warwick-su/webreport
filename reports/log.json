@@ -1,11 +1,5 @@
 [
   {
-    "checked_at": "2026-10-08T20:20:34.629192+00:00",
-    "url": "https://www.warwicksu.com/Shop/ReviewBasket/",
-    "report_file": "report-20261008-202044-207705.html",
-    "anchor": "section-3ae334970831cb51"
-  },
-  {
     "checked_at": "2026-10-08T20:20:38.952744+00:00",
     "url": "https://www.warwicksu.com/student-voice/elections/postsandcandidates/1756/",
     "report_file": "report-20261008-202044-207705.html",
@@ -1798,5 +1792,11 @@
     "url": "https://www.warwicksu.com/student-voice/elections/postsandcandidates/1756/",
     "report_file": "report-20261206-025229-205727.html",
     "anchor": "section-4133eee31265070c"
+  },
+  {
+    "checked_at": "2026-12-06T11:08:19.845520+00:00",
+    "url": "https://www.warwicksu.com/venues-events/events/",
+    "report_file": "report-20261206-110832-078048.html",
+    "anchor": "section-de59b32982af6c02"
   }
 ]
