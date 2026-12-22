@@ -1,17 +1,5 @@
 [
   {
-    "checked_at": "2026-10-19T00:35:46.705731+00:00",
-    "url": "https://www.warwicksu.com/venues-events/events/",
-    "report_file": "report-20261019-003602-722786.html",
-    "anchor": "section-de59b32982af6c02"
-  },
-  {
-    "checked_at": "2026-10-19T00:35:58.237747+00:00",
-    "url": "https://www.warwicksu.com/student-voice/elections/postsandcandidates/1756/",
-    "report_file": "report-20261019-003602-722786.html",
-    "anchor": "section-4133eee31265070c"
-  },
-  {
     "checked_at": "2026-10-19T11:31:19.490646+00:00",
     "url": "https://www.warwicksu.com/venues-events/events/",
     "report_file": "report-20261019-113132-567099.html",
@@ -1798,5 +1786,17 @@
     "url": "https://www.warwicksu.com/venues-events/events/",
     "report_file": "report-20261221-232157-895235.html",
     "anchor": "section-de59b32982af6c02"
+  },
+  {
+    "checked_at": "2026-12-22T04:49:02.850230+00:00",
+    "url": "https://www.warwicksu.com/venues-events/events/",
+    "report_file": "report-20261222-044914-271258.html",
+    "anchor": "section-de59b32982af6c02"
+  },
+  {
+    "checked_at": "2026-12-22T04:49:10.311868+00:00",
+    "url": "https://www.warwicksu.com/student-voice/elections/postsandcandidates/1756/",
+    "report_file": "report-20261222-044914-271258.html",
+    "anchor": "section-4133eee31265070c"
   }
 ]
